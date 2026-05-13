@@ -94,4 +94,4 @@ This project helped me learn:
 
 ### Philo Yesudas Philip
 
-- Portfolio: [Phil Portfolio]((https://project-1-personal-portfolio.vercel.app/))
+- Portfolio: https://project-1-personal-portfolio.vercel.app/
